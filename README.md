@@ -1,16 +1,86 @@
-# React + Vite
+# Pomodoro Timer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Pomodoro Timer built with React and Material UI.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://pomodoro.flawer.dev/
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Custom timer duration (in minutes)
+* Start, Stop, and Reset controls
+* Circular progress indicator
+* Color-changing progress ring based on remaining time
+* Responsive and lightweight interface
 
-## React Compiler
+## How It Works
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Enter the desired duration in minutes.
+2. Click **SET TIME** to apply the new duration.
+3. Click **START** to begin the countdown.
+4. Click **STOP** to pause the timer.
+5. Click **RESET** to return to the selected duration.
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone <repository-url>
+cd <repository-folder>
+npm install
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+## Technologies Used
+
+* React
+* Vite
+* Material UI
+
+---
+
+# Temporizador Pomodoro
+
+Un temporizador Pomodoro simple desarrollado con React y Material UI.
+
+🔗 **Demo en vivo:** https://pomodoro.flawer.dev/
+
+## Características
+
+* Duración personalizable (en minutos)
+* Controles de Inicio, Pausa y Reinicio
+* Indicador circular de progreso
+* Cambio de color según el tiempo restante
+* Interfaz ligera y responsiva
+
+## Cómo Funciona
+
+1. Ingresa la duración deseada en minutos.
+2. Haz clic en **SET TIME** para aplicar el tiempo.
+3. Haz clic en **START** para comenzar la cuenta regresiva.
+4. Haz clic en **STOP** para pausar el temporizador.
+5. Haz clic en **RESET** para volver al tiempo configurado.
+
+## Instalación
+
+```bash
+git clone <repository-url>
+cd <repository-folder>
+npm install
+npm run dev
+```
+
+## Compilación para Producción
+
+```bash
+npm run build
+```
+
+## Tecnologías Utilizadas
+
+* React
+* Vite
+* Material UI
