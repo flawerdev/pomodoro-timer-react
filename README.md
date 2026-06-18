@@ -22,8 +22,8 @@ A simple Pomodoro Timer built with React and Material UI.
 ## Installation
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/flawerdev/pomodoro-timer-react.git
+cd pomodoro-timer-react
 npm install
 npm run dev
 ```
@@ -67,9 +67,8 @@ Un temporizador Pomodoro simple desarrollado con React y Material UI.
 ## Instalación
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
-npm install
+git clone https://github.com/flawerdev/pomodoro-timer-react.git
+cd pomodoro-timer-react
 npm run dev
 ```
 
